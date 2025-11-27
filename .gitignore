@@ -63,3 +63,7 @@ migrations/
 .coverage
 # Ignore Jupyter Notebook checkpoints
 .ipynb_checkpoints/
+config/
+config/odoo.conf
+postgres_data/
+odoo17/
