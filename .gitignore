@@ -1,0 +1,65 @@
+# git ignore for odoo
+# Ignore Python compiled files
+*.pyc
+__pycache__/   
+# Ignore Odoo log files
+odoo.log
+# Ignore Odoo session files
+sessions/
+# Ignore database dump files
+*.dump
+# Ignore temporary files
+tmp/
+# Ignore Docker files
+docker-compose.override.yml
+.env
+# Ignore IDE specific files
+.vscode/
+.idea/
+# Ignore system files
+.DS_Store
+Thumbs.db
+# Ignore node modules
+node_modules/
+# Ignore build files
+dist/
+build/
+# Ignore coverage reports
+coverage/
+htmlcov/
+# Ignore virtual environments
+venv/
+env/
+.venv/
+.env/
+# Ignore Odoo addons cache
+addons_cache/
+# Ignore backup files
+*.bak
+*.swp
+*~
+# Ignore log files
+logs/
+*.log
+# Ignore compiled assets
+*.min.js
+*.min.css
+# Ignore test reports
+test-reports/
+# Ignore temporary database files
+*.sqlite3
+*.db
+# Ignore Odoo filestore
+filestore/
+# Ignore custom modules
+custom_addons/
+# Ignore local configuration files
+local_config.py 
+# Ignore migration files
+migrations/
+# Ignore SASS cache
+.sass-cache/
+# Ignore coverage files
+.coverage
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/

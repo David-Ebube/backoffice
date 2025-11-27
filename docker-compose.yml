@@ -1,0 +1,35 @@
+version: '3.8'
+services:
+  odoo:
+    image: odoo:17
+    depends_on:
+      - db
+    tty: true
+    ports:
+      - "8069:8069"
+    volumes: # Configure Volumes
+      - ./logs:/etc/odoo-logs/
+      - ./config:/etc/odoo/ # Odoo Config Path
+      - ./addons:/mnt/extra-addons
+    environment:
+      - HOST=db
+      - USER=odoo
+      - PASSWORD=odoo
+    container_name: odoo-web
+    restart: always
+  db:
+    image: postgres:18
+    container_name: odoo-db
+    environment: # Configure DB
+      - POSTGRES_USER=odoo
+      - POSTGRES_PASSWORD=odoo
+      - POSTGRES_DB=postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./postgres_data:/var/lib/postgresql/data
+    restart: always
+volumes:
+  odoo-web-data:
+  odoo-db-data:
+  odoo-logs:
